@@ -1,0 +1,146 @@
+{'flag=REJ'} | support = 0.0892
+{'flag=RSTO'} | support = 0.0124
+{'flag=RSTR'} | support = 0.0192
+{'flag=S0'} | support = 0.2767
+{'flag=SF'} | support = 0.5949
+{'label=ipsweep'} | support = 0.0286
+{'label=neptune'} | support = 0.3272
+{'label=nmap'} | support = 0.0119
+{'label=normal'} | support = 0.5346
+{'label=portsweep'} | support = 0.0233
+{'label=satan'} | support = 0.0288
+{'label=smurf'} | support = 0.0210
+{'protocol_type=icmp'} | support = 0.0658
+{'protocol_type=tcp'} | support = 0.8152
+{'protocol_type=udp'} | support = 0.1190
+{'service=domain_u'} | support = 0.0718
+{'service=eco_i'} | support = 0.0364
+{'service=ecr_i'} | support = 0.0244
+{'service=finger'} | support = 0.0140
+{'service=ftp'} | support = 0.0139
+{'service=ftp_data'} | support = 0.0545
+{'service=http'} | support = 0.3202
+{'service=other'} | support = 0.0346
+{'service=private'} | support = 0.1735
+{'service=smtp'} | support = 0.0581
+{'service=telnet'} | support = 0.0187
+{'flag=REJ', 'label=neptune'} | support = 0.0450
+{'flag=REJ', 'label=normal'} | support = 0.0214
+{'flag=REJ', 'label=satan'} | support = 0.0156
+{'flag=REJ', 'protocol_type=tcp'} | support = 0.0892
+{'flag=REJ', 'service=http'} | support = 0.0223
+{'flag=REJ', 'service=private'} | support = 0.0315
+{'flag=RSTO', 'protocol_type=tcp'} | support = 0.0124
+{'flag=RSTR', 'label=portsweep'} | support = 0.0173
+{'flag=RSTR', 'protocol_type=tcp'} | support = 0.0192
+{'flag=RSTR', 'service=private'} | support = 0.0111
+{'label=neptune', 'flag=S0'} | support = 0.2725
+{'flag=S0', 'protocol_type=tcp'} | support = 0.2767
+{'service=http', 'flag=S0'} | support = 0.0110
+{'service=private', 'flag=S0'} | support = 0.1016
+{'label=ipsweep', 'flag=SF'} | support = 0.0252
+{'flag=SF', 'label=normal'} | support = 0.5032
+{'label=satan', 'flag=SF'} | support = 0.0124
+{'label=smurf', 'flag=SF'} | support = 0.0210
+{'flag=SF', 'protocol_type=icmp'} | support = 0.0658
+{'flag=SF', 'protocol_type=tcp'} | support = 0.4101
+{'protocol_type=udp', 'flag=SF'} | support = 0.1190
+{'service=domain_u', 'flag=SF'} | support = 0.0718
+{'flag=SF', 'service=eco_i'} | support = 0.0364
+{'service=ecr_i', 'flag=SF'} | support = 0.0244
+{'flag=SF', 'service=ftp_data'} | support = 0.0440
+{'service=http', 'flag=SF'} | support = 0.2832
+{'flag=SF', 'service=other'} | support = 0.0222
+{'flag=SF', 'service=private'} | support = 0.0262
+{'service=smtp', 'flag=SF'} | support = 0.0547
+{'label=ipsweep', 'protocol_type=icmp'} | support = 0.0247
+{'label=ipsweep', 'service=eco_i'} | support = 0.0245
+{'label=neptune', 'protocol_type=tcp'} | support = 0.3272
+{'service=http', 'label=neptune'} | support = 0.0103
+{'service=private', 'label=neptune'} | support = 0.1197
+{'service=telnet', 'label=neptune'} | support = 0.0104
+{'label=normal', 'protocol_type=icmp'} | support = 0.0104
+{'label=normal', 'protocol_type=tcp'} | support = 0.4255
+{'protocol_type=udp', 'label=normal'} | support = 0.0987
+{'service=domain_u', 'label=normal'} | support = 0.0717
+{'service=ftp_data', 'label=normal'} | support = 0.0396
+{'service=http', 'label=normal'} | support = 0.3020
+{'label=normal', 'service=other'} | support = 0.0207
+{'service=smtp', 'label=normal'} | support = 0.0558
+{'label=portsweep', 'protocol_type=tcp'} | support = 0.0232
+{'label=portsweep', 'service=private'} | support = 0.0155
+{'label=satan', 'protocol_type=tcp'} | support = 0.0173
+{'protocol_type=udp', 'label=satan'} | support = 0.0112
+{'label=satan', 'service=private'} | support = 0.0171
+{'label=smurf', 'protocol_type=icmp'} | support = 0.0210
+{'service=ecr_i', 'label=smurf'} | support = 0.0210
+{'service=eco_i', 'protocol_type=icmp'} | support = 0.0364
+{'service=ecr_i', 'protocol_type=icmp'} | support = 0.0244
+{'service=finger', 'protocol_type=tcp'} | support = 0.0140
+{'service=ftp', 'protocol_type=tcp'} | support = 0.0139
+{'service=ftp_data', 'protocol_type=tcp'} | support = 0.0545
+{'service=http', 'protocol_type=tcp'} | support = 0.3202
+{'service=other', 'protocol_type=tcp'} | support = 0.0149
+{'service=private', 'protocol_type=tcp'} | support = 0.1473
+{'service=smtp', 'protocol_type=tcp'} | support = 0.0581
+{'service=telnet', 'protocol_type=tcp'} | support = 0.0187
+{'service=domain_u', 'protocol_type=udp'} | support = 0.0718
+{'protocol_type=udp', 'service=other'} | support = 0.0198
+{'protocol_type=udp', 'service=private'} | support = 0.0261
+{'flag=REJ', 'label=neptune', 'protocol_type=tcp'} | support = 0.0450
+{'flag=REJ', 'service=private', 'label=neptune'} | support = 0.0179
+{'flag=REJ', 'label=normal', 'protocol_type=tcp'} | support = 0.0214
+{'flag=REJ', 'service=http', 'label=normal'} | support = 0.0208
+{'flag=REJ', 'label=satan', 'protocol_type=tcp'} | support = 0.0156
+{'flag=REJ', 'service=http', 'protocol_type=tcp'} | support = 0.0223
+{'flag=REJ', 'service=private', 'protocol_type=tcp'} | support = 0.0315
+{'flag=RSTR', 'label=portsweep', 'protocol_type=tcp'} | support = 0.0173
+{'flag=RSTR', 'label=portsweep', 'service=private'} | support = 0.0111
+{'flag=RSTR', 'service=private', 'protocol_type=tcp'} | support = 0.0111
+{'flag=S0', 'label=neptune', 'protocol_type=tcp'} | support = 0.2725
+{'service=private', 'label=neptune', 'flag=S0'} | support = 0.1012
+{'flag=S0', 'service=http', 'protocol_type=tcp'} | support = 0.0110
+{'flag=S0', 'service=private', 'protocol_type=tcp'} | support = 0.1016
+{'label=ipsweep', 'flag=SF', 'protocol_type=icmp'} | support = 0.0247
+{'label=ipsweep', 'service=eco_i', 'flag=SF'} | support = 0.0245
+{'flag=SF', 'label=normal', 'protocol_type=icmp'} | support = 0.0104
+{'flag=SF', 'label=normal', 'protocol_type=tcp'} | support = 0.3941
+{'protocol_type=udp', 'flag=SF', 'label=normal'} | support = 0.0987
+{'service=domain_u', 'flag=SF', 'label=normal'} | support = 0.0717
+{'flag=SF', 'service=ftp_data', 'label=normal'} | support = 0.0391
+{'service=http', 'flag=SF', 'label=normal'} | support = 0.2763
+{'flag=SF', 'label=normal', 'service=other'} | support = 0.0202
+{'service=smtp', 'flag=SF', 'label=normal'} | support = 0.0544
+{'protocol_type=udp', 'label=satan', 'flag=SF'} | support = 0.0112
+{'label=smurf', 'flag=SF', 'protocol_type=icmp'} | support = 0.0210
+{'label=smurf', 'service=ecr_i', 'flag=SF'} | support = 0.0210
+{'service=eco_i', 'flag=SF', 'protocol_type=icmp'} | support = 0.0364
+{'service=ecr_i', 'flag=SF', 'protocol_type=icmp'} | support = 0.0244
+{'flag=SF', 'service=ftp_data', 'protocol_type=tcp'} | support = 0.0440
+{'service=http', 'flag=SF', 'protocol_type=tcp'} | support = 0.2832
+{'service=smtp', 'flag=SF', 'protocol_type=tcp'} | support = 0.0547
+{'service=domain_u', 'protocol_type=udp', 'flag=SF'} | support = 0.0718
+{'protocol_type=udp', 'flag=SF', 'service=other'} | support = 0.0198
+{'protocol_type=udp', 'flag=SF', 'service=private'} | support = 0.0261
+{'label=ipsweep', 'service=eco_i', 'protocol_type=icmp'} | support = 0.0245
+{'service=http', 'label=neptune', 'protocol_type=tcp'} | support = 0.0103
+{'service=private', 'label=neptune', 'protocol_type=tcp'} | support = 0.1197
+{'service=telnet', 'label=neptune', 'protocol_type=tcp'} | support = 0.0104
+{'label=normal', 'service=ftp_data', 'protocol_type=tcp'} | support = 0.0396
+{'service=http', 'label=normal', 'protocol_type=tcp'} | support = 0.3020
+{'service=smtp', 'label=normal', 'protocol_type=tcp'} | support = 0.0558
+{'service=domain_u', 'protocol_type=udp', 'label=normal'} | support = 0.0717
+{'protocol_type=udp', 'label=normal', 'service=other'} | support = 0.0179
+{'label=portsweep', 'service=private', 'protocol_type=tcp'} | support = 0.0155
+{'service=ecr_i', 'label=smurf', 'protocol_type=icmp'} | support = 0.0210
+{'flag=REJ', 'service=private', 'label=neptune', 'protocol_type=tcp'} | support = 0.0179
+{'flag=REJ', 'service=http', 'label=normal', 'protocol_type=tcp'} | support = 0.0208
+{'flag=RSTR', 'service=private', 'label=portsweep', 'protocol_type=tcp'} | support = 0.0111
+{'protocol_type=tcp', 'service=private', 'label=neptune', 'flag=S0'} | support = 0.1012
+{'service=eco_i', 'label=ipsweep', 'flag=SF', 'protocol_type=icmp'} | support = 0.0245
+{'flag=SF', 'service=ftp_data', 'protocol_type=tcp', 'label=normal'} | support = 0.0391
+{'service=http', 'flag=SF', 'protocol_type=tcp', 'label=normal'} | support = 0.2763
+{'service=smtp', 'flag=SF', 'label=normal', 'protocol_type=tcp'} | support = 0.0544
+{'service=domain_u', 'protocol_type=udp', 'flag=SF', 'label=normal'} | support = 0.0717
+{'protocol_type=udp', 'flag=SF', 'label=normal', 'service=other'} | support = 0.0179
+{'label=smurf', 'service=ecr_i', 'flag=SF', 'protocol_type=icmp'} | support = 0.0210

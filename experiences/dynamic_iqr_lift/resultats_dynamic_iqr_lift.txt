@@ -1,0 +1,280 @@
+=====================================
+VERSION : dynamic_iqr_lift
+DATASET : cleaned_transactions.txt
+MIN CONFIDENCE : 0.8
+MIN LIFT : 1.2
+TEMPS D'EXECUTION : 26.5746 sec
+NOMBRE D'ITEMSETS : 114
+NOMBRE DE REGLES : 153
+=====================================
+
+----- ITEMSETS FREQUENTS -----
+{'flag=REJ'} | support = 0.0892
+{'flag=RSTO'} | support = 0.0124
+{'flag=RSTR'} | support = 0.0192
+{'flag=S0'} | support = 0.2767
+{'flag=SF'} | support = 0.5949
+{'label=ipsweep'} | support = 0.0286
+{'label=neptune'} | support = 0.3272
+{'label=nmap'} | support = 0.0119
+{'label=normal'} | support = 0.5346
+{'label=portsweep'} | support = 0.0233
+{'label=satan'} | support = 0.0288
+{'label=smurf'} | support = 0.0210
+{'protocol_type=icmp'} | support = 0.0658
+{'protocol_type=tcp'} | support = 0.8152
+{'protocol_type=udp'} | support = 0.1190
+{'service=domain_u'} | support = 0.0718
+{'service=eco_i'} | support = 0.0364
+{'service=ecr_i'} | support = 0.0244
+{'service=finger'} | support = 0.0140
+{'service=ftp'} | support = 0.0139
+{'service=ftp_data'} | support = 0.0545
+{'service=http'} | support = 0.3202
+{'service=other'} | support = 0.0346
+{'service=private'} | support = 0.1735
+{'service=smtp'} | support = 0.0581
+{'service=telnet'} | support = 0.0187
+{'flag=REJ', 'label=neptune'} | support = 0.0450
+{'flag=REJ', 'label=normal'} | support = 0.0214
+{'flag=REJ', 'protocol_type=tcp'} | support = 0.0892
+{'flag=REJ', 'service=http'} | support = 0.0223
+{'flag=REJ', 'service=private'} | support = 0.0315
+{'label=portsweep', 'flag=RSTR'} | support = 0.0173
+{'flag=RSTR', 'protocol_type=tcp'} | support = 0.0192
+{'flag=S0', 'label=neptune'} | support = 0.2725
+{'flag=S0', 'protocol_type=tcp'} | support = 0.2767
+{'flag=S0', 'service=private'} | support = 0.1016
+{'label=ipsweep', 'flag=SF'} | support = 0.0252
+{'label=normal', 'flag=SF'} | support = 0.5032
+{'label=smurf', 'flag=SF'} | support = 0.0210
+{'protocol_type=icmp', 'flag=SF'} | support = 0.0658
+{'flag=SF', 'protocol_type=tcp'} | support = 0.4101
+{'flag=SF', 'protocol_type=udp'} | support = 0.1190
+{'flag=SF', 'service=domain_u'} | support = 0.0718
+{'service=eco_i', 'flag=SF'} | support = 0.0364
+{'service=ecr_i', 'flag=SF'} | support = 0.0244
+{'flag=SF', 'service=ftp_data'} | support = 0.0440
+{'service=http', 'flag=SF'} | support = 0.2832
+{'service=other', 'flag=SF'} | support = 0.0222
+{'service=private', 'flag=SF'} | support = 0.0262
+{'flag=SF', 'service=smtp'} | support = 0.0547
+{'protocol_type=icmp', 'label=ipsweep'} | support = 0.0247
+{'service=eco_i', 'label=ipsweep'} | support = 0.0245
+{'protocol_type=tcp', 'label=neptune'} | support = 0.3272
+{'service=private', 'label=neptune'} | support = 0.1197
+{'label=normal', 'protocol_type=tcp'} | support = 0.4255
+{'label=normal', 'protocol_type=udp'} | support = 0.0987
+{'label=normal', 'service=domain_u'} | support = 0.0717
+{'label=normal', 'service=ftp_data'} | support = 0.0396
+{'label=normal', 'service=http'} | support = 0.3020
+{'service=other', 'label=normal'} | support = 0.0207
+{'label=normal', 'service=smtp'} | support = 0.0558
+{'label=portsweep', 'protocol_type=tcp'} | support = 0.0232
+{'label=satan', 'protocol_type=tcp'} | support = 0.0173
+{'label=satan', 'service=private'} | support = 0.0171
+{'label=smurf', 'protocol_type=icmp'} | support = 0.0210
+{'service=ecr_i', 'label=smurf'} | support = 0.0210
+{'service=eco_i', 'protocol_type=icmp'} | support = 0.0364
+{'service=ecr_i', 'protocol_type=icmp'} | support = 0.0244
+{'protocol_type=tcp', 'service=ftp_data'} | support = 0.0545
+{'service=http', 'protocol_type=tcp'} | support = 0.3202
+{'service=private', 'protocol_type=tcp'} | support = 0.1473
+{'protocol_type=tcp', 'service=smtp'} | support = 0.0581
+{'service=telnet', 'protocol_type=tcp'} | support = 0.0187
+{'protocol_type=udp', 'service=domain_u'} | support = 0.0718
+{'service=other', 'protocol_type=udp'} | support = 0.0198
+{'service=private', 'protocol_type=udp'} | support = 0.0261
+{'flag=REJ', 'protocol_type=tcp', 'label=neptune'} | support = 0.0450
+{'flag=REJ', 'label=normal', 'protocol_type=tcp'} | support = 0.0214
+{'flag=REJ', 'label=normal', 'service=http'} | support = 0.0208
+{'flag=REJ', 'service=http', 'protocol_type=tcp'} | support = 0.0223
+{'service=private', 'flag=REJ', 'protocol_type=tcp'} | support = 0.0315
+{'flag=S0', 'protocol_type=tcp', 'label=neptune'} | support = 0.2725
+{'flag=S0', 'service=private', 'label=neptune'} | support = 0.1012
+{'flag=S0', 'service=private', 'protocol_type=tcp'} | support = 0.1016
+{'label=ipsweep', 'protocol_type=icmp', 'flag=SF'} | support = 0.0247
+{'service=eco_i', 'label=ipsweep', 'flag=SF'} | support = 0.0245
+{'label=normal', 'protocol_type=tcp', 'flag=SF'} | support = 0.3941
+{'label=normal', 'flag=SF', 'protocol_type=udp'} | support = 0.0987
+{'label=normal', 'flag=SF', 'service=domain_u'} | support = 0.0717
+{'label=normal', 'flag=SF', 'service=ftp_data'} | support = 0.0391
+{'label=normal', 'flag=SF', 'service=http'} | support = 0.2763
+{'service=other', 'label=normal', 'flag=SF'} | support = 0.0202
+{'label=normal', 'flag=SF', 'service=smtp'} | support = 0.0544
+{'label=smurf', 'protocol_type=icmp', 'flag=SF'} | support = 0.0210
+{'service=ecr_i', 'label=smurf', 'flag=SF'} | support = 0.0210
+{'service=eco_i', 'protocol_type=icmp', 'flag=SF'} | support = 0.0364
+{'service=ecr_i', 'protocol_type=icmp', 'flag=SF'} | support = 0.0244
+{'flag=SF', 'protocol_type=tcp', 'service=ftp_data'} | support = 0.0440
+{'service=http', 'flag=SF', 'protocol_type=tcp'} | support = 0.2832
+{'flag=SF', 'protocol_type=tcp', 'service=smtp'} | support = 0.0547
+{'flag=SF', 'protocol_type=udp', 'service=domain_u'} | support = 0.0718
+{'service=private', 'flag=SF', 'protocol_type=udp'} | support = 0.0261
+{'service=eco_i', 'protocol_type=icmp', 'label=ipsweep'} | support = 0.0245
+{'protocol_type=tcp', 'service=private', 'label=neptune'} | support = 0.1197
+{'label=normal', 'protocol_type=tcp', 'service=ftp_data'} | support = 0.0396
+{'label=normal', 'protocol_type=tcp', 'service=http'} | support = 0.3020
+{'label=normal', 'protocol_type=tcp', 'service=smtp'} | support = 0.0558
+{'label=normal', 'protocol_type=udp', 'service=domain_u'} | support = 0.0717
+{'service=ecr_i', 'label=smurf', 'protocol_type=icmp'} | support = 0.0210
+{'flag=S0', 'service=private', 'protocol_type=tcp', 'label=neptune'} | support = 0.1012
+{'label=normal', 'flag=SF', 'protocol_type=tcp', 'service=ftp_data'} | support = 0.0391
+{'protocol_type=tcp', 'flag=SF', 'service=http', 'label=normal'} | support = 0.2763
+{'label=normal', 'flag=SF', 'protocol_type=tcp', 'service=smtp'} | support = 0.0544
+{'label=normal', 'flag=SF', 'protocol_type=udp', 'service=domain_u'} | support = 0.0717
+
+----- REGLES D'ASSOCIATION -----
+{'service=ftp_data'} ==> {'protocol_type=tcp'} | support = 0.0545 | confidence = 1.0000 | lift = 1.2267
+{'service=ftp_data'} ==> {'flag=SF'} | support = 0.0440 | confidence = 0.8077 | lift = 1.3577
+{'label=normal'} ==> {'flag=SF'} | support = 0.5032 | confidence = 0.9413 | lift = 1.5823
+{'flag=SF'} ==> {'label=normal'} | support = 0.5032 | confidence = 0.8459 | lift = 1.5823
+{'protocol_type=udp'} ==> {'label=normal'} | support = 0.0987 | confidence = 0.8293 | lift = 1.5513
+{'protocol_type=udp'} ==> {'flag=SF'} | support = 0.1190 | confidence = 1.0000 | lift = 1.6809
+{'flag=S0'} ==> {'protocol_type=tcp'} | support = 0.2767 | confidence = 1.0000 | lift = 1.2267
+{'label=neptune'} ==> {'protocol_type=tcp'} | support = 0.3272 | confidence = 1.0000 | lift = 1.2267
+{'flag=S0'} ==> {'label=neptune'} | support = 0.2725 | confidence = 0.9849 | lift = 3.0105
+{'label=neptune'} ==> {'flag=S0'} | support = 0.2725 | confidence = 0.8329 | lift = 3.0105
+{'service=http'} ==> {'label=normal'} | support = 0.3020 | confidence = 0.9433 | lift = 1.7645
+{'service=http'} ==> {'protocol_type=tcp'} | support = 0.3202 | confidence = 1.0000 | lift = 1.2267
+{'service=http'} ==> {'flag=SF'} | support = 0.2832 | confidence = 0.8845 | lift = 1.4867
+{'flag=REJ'} ==> {'protocol_type=tcp'} | support = 0.0892 | confidence = 1.0000 | lift = 1.2267
+{'service=eco_i'} ==> {'protocol_type=icmp'} | support = 0.0364 | confidence = 1.0000 | lift = 15.1939
+{'label=ipsweep'} ==> {'flag=SF'} | support = 0.0252 | confidence = 0.8816 | lift = 1.4819
+{'service=eco_i'} ==> {'flag=SF'} | support = 0.0364 | confidence = 1.0000 | lift = 1.6809
+{'label=ipsweep'} ==> {'protocol_type=icmp'} | support = 0.0247 | confidence = 0.8661 | lift = 13.1591
+{'protocol_type=icmp'} ==> {'flag=SF'} | support = 0.0658 | confidence = 1.0000 | lift = 1.6809
+{'label=ipsweep'} ==> {'service=eco_i'} | support = 0.0245 | confidence = 0.8586 | lift = 23.5841
+{'service=telnet'} ==> {'protocol_type=tcp'} | support = 0.0187 | confidence = 1.0000 | lift = 1.2267
+{'label=portsweep'} ==> {'protocol_type=tcp'} | support = 0.0232 | confidence = 0.9983 | lift = 1.2247
+{'service=domain_u'} ==> {'flag=SF'} | support = 0.0718 | confidence = 1.0000 | lift = 1.6809
+{'service=domain_u'} ==> {'protocol_type=udp'} | support = 0.0718 | confidence = 1.0000 | lift = 8.4021
+{'service=domain_u'} ==> {'label=normal'} | support = 0.0717 | confidence = 0.9990 | lift = 1.8688
+{'service=smtp'} ==> {'label=normal'} | support = 0.0558 | confidence = 0.9612 | lift = 1.7980
+{'service=smtp'} ==> {'flag=SF'} | support = 0.0547 | confidence = 0.9416 | lift = 1.5827
+{'service=smtp'} ==> {'protocol_type=tcp'} | support = 0.0581 | confidence = 1.0000 | lift = 1.2267
+{'flag=RSTR'} ==> {'label=portsweep'} | support = 0.0173 | confidence = 0.9000 | lift = 38.6834
+{'flag=RSTR'} ==> {'protocol_type=tcp'} | support = 0.0192 | confidence = 1.0000 | lift = 1.2267
+{'label=smurf'} ==> {'flag=SF'} | support = 0.0210 | confidence = 1.0000 | lift = 1.6809
+{'label=smurf'} ==> {'protocol_type=icmp'} | support = 0.0210 | confidence = 1.0000 | lift = 15.1939
+{'service=ecr_i'} ==> {'label=smurf'} | support = 0.0210 | confidence = 0.8599 | lift = 40.9402
+{'label=smurf'} ==> {'service=ecr_i'} | support = 0.0210 | confidence = 1.0000 | lift = 40.9402
+{'service=ecr_i'} ==> {'flag=SF'} | support = 0.0244 | confidence = 1.0000 | lift = 1.6809
+{'service=ecr_i'} ==> {'protocol_type=icmp'} | support = 0.0244 | confidence = 1.0000 | lift = 15.1939
+{'label=normal', 'service=ftp_data'} ==> {'protocol_type=tcp'} | support = 0.0396 | confidence = 1.0000 | lift = 1.2267
+{'label=normal', 'service=ftp_data'} ==> {'flag=SF'} | support = 0.0391 | confidence = 0.9886 | lift = 1.6616
+{'flag=SF', 'service=ftp_data'} ==> {'label=normal'} | support = 0.0391 | confidence = 0.8892 | lift = 1.6633
+{'label=normal', 'protocol_type=tcp'} ==> {'flag=SF'} | support = 0.3941 | confidence = 0.9263 | lift = 1.5570
+{'flag=SF', 'protocol_type=tcp'} ==> {'label=normal'} | support = 0.3941 | confidence = 0.9611 | lift = 1.7978
+{'service=ftp_data'} ==> {'protocol_type=tcp', 'flag=SF'} | support = 0.0440 | confidence = 0.8077 | lift = 1.9696
+{'flag=SF', 'service=ftp_data'} ==> {'protocol_type=tcp'} | support = 0.0440 | confidence = 1.0000 | lift = 1.2267
+{'protocol_type=tcp', 'service=ftp_data'} ==> {'flag=SF'} | support = 0.0440 | confidence = 0.8077 | lift = 1.3577
+{'protocol_type=udp'} ==> {'label=normal', 'flag=SF'} | support = 0.0987 | confidence = 0.8293 | lift = 1.6480
+{'label=normal', 'protocol_type=udp'} ==> {'flag=SF'} | support = 0.0987 | confidence = 1.0000 | lift = 1.6809
+{'flag=SF', 'protocol_type=udp'} ==> {'label=normal'} | support = 0.0987 | confidence = 0.8293 | lift = 1.5513
+{'service=other', 'label=normal'} ==> {'flag=SF'} | support = 0.0202 | confidence = 0.9793 | lift = 1.6460
+{'service=other', 'flag=SF'} ==> {'label=normal'} | support = 0.0202 | confidence = 0.9133 | lift = 1.7085
+{'flag=S0'} ==> {'protocol_type=tcp', 'label=neptune'} | support = 0.2725 | confidence = 0.9849 | lift = 3.0105
+{'label=neptune'} ==> {'protocol_type=tcp', 'flag=S0'} | support = 0.2725 | confidence = 0.8329 | lift = 3.0105
+{'protocol_type=tcp', 'flag=S0'} ==> {'label=neptune'} | support = 0.2725 | confidence = 0.9849 | lift = 3.0105
+{'flag=S0', 'label=neptune'} ==> {'protocol_type=tcp'} | support = 0.2725 | confidence = 1.0000 | lift = 1.2267
+{'protocol_type=tcp', 'label=neptune'} ==> {'flag=S0'} | support = 0.2725 | confidence = 0.8329 | lift = 3.0105
+{'service=private', 'flag=S0'} ==> {'protocol_type=tcp'} | support = 0.1016 | confidence = 1.0000 | lift = 1.2267
+{'service=private', 'flag=S0'} ==> {'label=neptune'} | support = 0.1012 | confidence = 0.9965 | lift = 3.0458
+{'service=private', 'label=neptune'} ==> {'flag=S0'} | support = 0.1012 | confidence = 0.8455 | lift = 3.0563
+{'service=private', 'protocol_type=tcp'} ==> {'label=neptune'} | support = 0.1197 | confidence = 0.8124 | lift = 2.4830
+{'service=private', 'label=neptune'} ==> {'protocol_type=tcp'} | support = 0.1197 | confidence = 1.0000 | lift = 1.2267
+{'service=http'} ==> {'label=normal', 'protocol_type=tcp'} | support = 0.3020 | confidence = 0.9433 | lift = 2.2169
+{'label=normal', 'service=http'} ==> {'protocol_type=tcp'} | support = 0.3020 | confidence = 1.0000 | lift = 1.2267
+{'service=http', 'protocol_type=tcp'} ==> {'label=normal'} | support = 0.3020 | confidence = 0.9433 | lift = 1.7645
+{'service=http'} ==> {'protocol_type=tcp', 'flag=SF'} | support = 0.2832 | confidence = 0.8845 | lift = 2.1567
+{'flag=SF', 'service=http'} ==> {'protocol_type=tcp'} | support = 0.2832 | confidence = 1.0000 | lift = 1.2267
+{'protocol_type=tcp', 'service=http'} ==> {'flag=SF'} | support = 0.2832 | confidence = 0.8845 | lift = 1.4867
+{'service=http'} ==> {'label=normal', 'flag=SF'} | support = 0.2763 | confidence = 0.8630 | lift = 1.7149
+{'label=normal', 'service=http'} ==> {'flag=SF'} | support = 0.2763 | confidence = 0.9149 | lift = 1.5379
+{'service=http', 'flag=SF'} ==> {'label=normal'} | support = 0.2763 | confidence = 0.9758 | lift = 1.8253
+{'flag=REJ', 'label=neptune'} ==> {'protocol_type=tcp'} | support = 0.0450 | confidence = 1.0000 | lift = 1.2267
+{'flag=REJ', 'service=private'} ==> {'protocol_type=tcp'} | support = 0.0315 | confidence = 1.0000 | lift = 1.2267
+{'label=ipsweep'} ==> {'service=eco_i', 'protocol_type=icmp'} | support = 0.0245 | confidence = 0.8586 | lift = 23.5841
+{'service=eco_i', 'label=ipsweep'} ==> {'protocol_type=icmp'} | support = 0.0245 | confidence = 1.0000 | lift = 15.1939
+{'protocol_type=icmp', 'label=ipsweep'} ==> {'service=eco_i'} | support = 0.0245 | confidence = 0.9913 | lift = 27.2311
+{'service=eco_i'} ==> {'protocol_type=icmp', 'flag=SF'} | support = 0.0364 | confidence = 1.0000 | lift = 15.1939
+{'service=eco_i', 'protocol_type=icmp'} ==> {'flag=SF'} | support = 0.0364 | confidence = 1.0000 | lift = 1.6809
+{'service=eco_i', 'flag=SF'} ==> {'protocol_type=icmp'} | support = 0.0364 | confidence = 1.0000 | lift = 15.1939
+{'label=ipsweep'} ==> {'service=eco_i', 'flag=SF'} | support = 0.0245 | confidence = 0.8586 | lift = 23.5841
+{'service=eco_i', 'label=ipsweep'} ==> {'flag=SF'} | support = 0.0245 | confidence = 1.0000 | lift = 1.6809
+{'flag=SF', 'label=ipsweep'} ==> {'service=eco_i'} | support = 0.0245 | confidence = 0.9738 | lift = 26.7505
+{'label=ipsweep'} ==> {'protocol_type=icmp', 'flag=SF'} | support = 0.0247 | confidence = 0.8661 | lift = 13.1591
+{'protocol_type=icmp', 'label=ipsweep'} ==> {'flag=SF'} | support = 0.0247 | confidence = 1.0000 | lift = 1.6809
+{'flag=SF', 'label=ipsweep'} ==> {'protocol_type=icmp'} | support = 0.0247 | confidence = 0.9824 | lift = 14.9258
+{'service=domain_u'} ==> {'label=normal', 'protocol_type=udp'} | support = 0.0717 | confidence = 0.9990 | lift = 10.1213
+{'label=normal', 'service=domain_u'} ==> {'protocol_type=udp'} | support = 0.0717 | confidence = 1.0000 | lift = 8.4021
+{'protocol_type=udp', 'service=domain_u'} ==> {'label=normal'} | support = 0.0717 | confidence = 0.9990 | lift = 1.8688
+{'service=domain_u'} ==> {'label=normal', 'flag=SF'} | support = 0.0717 | confidence = 0.9990 | lift = 1.9852
+{'label=normal', 'service=domain_u'} ==> {'flag=SF'} | support = 0.0717 | confidence = 1.0000 | lift = 1.6809
+{'flag=SF', 'service=domain_u'} ==> {'label=normal'} | support = 0.0717 | confidence = 0.9990 | lift = 1.8688
+{'service=domain_u'} ==> {'flag=SF', 'protocol_type=udp'} | support = 0.0718 | confidence = 1.0000 | lift = 8.4021
+{'flag=SF', 'service=domain_u'} ==> {'protocol_type=udp'} | support = 0.0718 | confidence = 1.0000 | lift = 8.4021
+{'protocol_type=udp', 'service=domain_u'} ==> {'flag=SF'} | support = 0.0718 | confidence = 1.0000 | lift = 1.6809
+{'flag=SF', 'service=private'} ==> {'protocol_type=udp'} | support = 0.0261 | confidence = 0.9982 | lift = 8.3868
+{'service=private', 'protocol_type=udp'} ==> {'flag=SF'} | support = 0.0261 | confidence = 1.0000 | lift = 1.6809
+{'service=smtp'} ==> {'label=normal', 'flag=SF'} | support = 0.0544 | confidence = 0.9379 | lift = 1.8638
+{'label=normal', 'service=smtp'} ==> {'flag=SF'} | support = 0.0544 | confidence = 0.9758 | lift = 1.6402
+{'flag=SF', 'service=smtp'} ==> {'label=normal'} | support = 0.0544 | confidence = 0.9961 | lift = 1.8633
+{'service=smtp'} ==> {'protocol_type=tcp', 'flag=SF'} | support = 0.0547 | confidence = 0.9416 | lift = 2.2961
+{'flag=SF', 'service=smtp'} ==> {'protocol_type=tcp'} | support = 0.0547 | confidence = 1.0000 | lift = 1.2267
+{'protocol_type=tcp', 'service=smtp'} ==> {'flag=SF'} | support = 0.0547 | confidence = 0.9416 | lift = 1.5827
+{'service=smtp'} ==> {'label=normal', 'protocol_type=tcp'} | support = 0.0558 | confidence = 0.9612 | lift = 2.2590
+{'label=normal', 'service=smtp'} ==> {'protocol_type=tcp'} | support = 0.0558 | confidence = 1.0000 | lift = 1.2267
+{'protocol_type=tcp', 'service=smtp'} ==> {'label=normal'} | support = 0.0558 | confidence = 0.9612 | lift = 1.7980
+{'flag=REJ', 'service=http'} ==> {'protocol_type=tcp'} | support = 0.0223 | confidence = 1.0000 | lift = 1.2267
+{'flag=REJ', 'label=normal'} ==> {'protocol_type=tcp'} | support = 0.0214 | confidence = 1.0000 | lift = 1.2267
+{'flag=REJ', 'label=normal'} ==> {'service=http'} | support = 0.0208 | confidence = 0.9710 | lift = 3.0325
+{'flag=REJ', 'service=http'} ==> {'label=normal'} | support = 0.0208 | confidence = 0.9306 | lift = 1.7408
+{'service=ecr_i'} ==> {'label=smurf', 'flag=SF'} | support = 0.0210 | confidence = 0.8599 | lift = 40.9402
+{'label=smurf'} ==> {'service=ecr_i', 'flag=SF'} | support = 0.0210 | confidence = 1.0000 | lift = 40.9402
+{'service=ecr_i', 'label=smurf'} ==> {'flag=SF'} | support = 0.0210 | confidence = 1.0000 | lift = 1.6809
+{'service=ecr_i', 'flag=SF'} ==> {'label=smurf'} | support = 0.0210 | confidence = 0.8599 | lift = 40.9402
+{'label=smurf', 'flag=SF'} ==> {'service=ecr_i'} | support = 0.0210 | confidence = 1.0000 | lift = 40.9402
+{'service=ecr_i'} ==> {'protocol_type=icmp', 'flag=SF'} | support = 0.0244 | confidence = 1.0000 | lift = 15.1939
+{'service=ecr_i', 'protocol_type=icmp'} ==> {'flag=SF'} | support = 0.0244 | confidence = 1.0000 | lift = 1.6809
+{'service=ecr_i', 'flag=SF'} ==> {'protocol_type=icmp'} | support = 0.0244 | confidence = 1.0000 | lift = 15.1939
+{'service=ecr_i'} ==> {'protocol_type=icmp', 'label=smurf'} | support = 0.0210 | confidence = 0.8599 | lift = 40.9402
+{'label=smurf'} ==> {'service=ecr_i', 'protocol_type=icmp'} | support = 0.0210 | confidence = 1.0000 | lift = 40.9402
+{'service=ecr_i', 'label=smurf'} ==> {'protocol_type=icmp'} | support = 0.0210 | confidence = 1.0000 | lift = 15.1939
+{'service=ecr_i', 'protocol_type=icmp'} ==> {'label=smurf'} | support = 0.0210 | confidence = 0.8599 | lift = 40.9402
+{'protocol_type=icmp', 'label=smurf'} ==> {'service=ecr_i'} | support = 0.0210 | confidence = 1.0000 | lift = 40.9402
+{'label=smurf'} ==> {'protocol_type=icmp', 'flag=SF'} | support = 0.0210 | confidence = 1.0000 | lift = 15.1939
+{'protocol_type=icmp', 'label=smurf'} ==> {'flag=SF'} | support = 0.0210 | confidence = 1.0000 | lift = 1.6809
+{'label=smurf', 'flag=SF'} ==> {'protocol_type=icmp'} | support = 0.0210 | confidence = 1.0000 | lift = 15.1939
+{'label=normal', 'service=ftp_data'} ==> {'flag=SF', 'protocol_type=tcp'} | support = 0.0391 | confidence = 0.9886 | lift = 2.4106
+{'flag=SF', 'service=ftp_data'} ==> {'label=normal', 'protocol_type=tcp'} | support = 0.0391 | confidence = 0.8892 | lift = 2.0898
+{'label=normal', 'protocol_type=tcp', 'service=ftp_data'} ==> {'flag=SF'} | support = 0.0391 | confidence = 0.9886 | lift = 1.6616
+{'flag=SF', 'protocol_type=tcp', 'service=ftp_data'} ==> {'label=normal'} | support = 0.0391 | confidence = 0.8892 | lift = 1.6633
+{'label=normal', 'flag=SF', 'service=ftp_data'} ==> {'protocol_type=tcp'} | support = 0.0391 | confidence = 1.0000 | lift = 1.2267
+{'service=private', 'label=neptune'} ==> {'flag=S0', 'protocol_type=tcp'} | support = 0.1012 | confidence = 0.8455 | lift = 3.0563
+{'flag=S0', 'service=private'} ==> {'protocol_type=tcp', 'label=neptune'} | support = 0.1012 | confidence = 0.9965 | lift = 3.0458
+{'service=private', 'protocol_type=tcp', 'label=neptune'} ==> {'flag=S0'} | support = 0.1012 | confidence = 0.8455 | lift = 3.0563
+{'flag=S0', 'service=private', 'protocol_type=tcp'} ==> {'label=neptune'} | support = 0.1012 | confidence = 0.9965 | lift = 3.0458
+{'flag=S0', 'service=private', 'label=neptune'} ==> {'protocol_type=tcp'} | support = 0.1012 | confidence = 1.0000 | lift = 1.2267
+{'service=http'} ==> {'label=normal', 'flag=SF', 'protocol_type=tcp'} | support = 0.2763 | confidence = 0.8630 | lift = 2.1896
+{'protocol_type=tcp', 'service=http'} ==> {'label=normal', 'flag=SF'} | support = 0.2763 | confidence = 0.8630 | lift = 1.7149
+{'label=normal', 'service=http'} ==> {'flag=SF', 'protocol_type=tcp'} | support = 0.2763 | confidence = 0.9149 | lift = 2.2310
+{'flag=SF', 'service=http'} ==> {'label=normal', 'protocol_type=tcp'} | support = 0.2763 | confidence = 0.9758 | lift = 2.2933
+{'protocol_type=tcp', 'service=http', 'label=normal'} ==> {'flag=SF'} | support = 0.2763 | confidence = 0.9149 | lift = 1.5379
+{'protocol_type=tcp', 'flag=SF', 'service=http'} ==> {'label=normal'} | support = 0.2763 | confidence = 0.9758 | lift = 1.8253
+{'label=normal', 'flag=SF', 'service=http'} ==> {'protocol_type=tcp'} | support = 0.2763 | confidence = 1.0000 | lift = 1.2267
+{'service=domain_u'} ==> {'label=normal', 'flag=SF', 'protocol_type=udp'} | support = 0.0717 | confidence = 0.9990 | lift = 10.1213
+{'protocol_type=udp', 'service=domain_u'} ==> {'label=normal', 'flag=SF'} | support = 0.0717 | confidence = 0.9990 | lift = 1.9852
+{'label=normal', 'service=domain_u'} ==> {'flag=SF', 'protocol_type=udp'} | support = 0.0717 | confidence = 1.0000 | lift = 8.4021
+{'flag=SF', 'service=domain_u'} ==> {'label=normal', 'protocol_type=udp'} | support = 0.0717 | confidence = 0.9990 | lift = 10.1213
+{'label=normal', 'protocol_type=udp', 'service=domain_u'} ==> {'flag=SF'} | support = 0.0717 | confidence = 1.0000 | lift = 1.6809
+{'flag=SF', 'protocol_type=udp', 'service=domain_u'} ==> {'label=normal'} | support = 0.0717 | confidence = 0.9990 | lift = 1.8688
+{'label=normal', 'flag=SF', 'service=domain_u'} ==> {'protocol_type=udp'} | support = 0.0717 | confidence = 1.0000 | lift = 8.4021
+{'service=smtp'} ==> {'label=normal', 'flag=SF', 'protocol_type=tcp'} | support = 0.0544 | confidence = 0.9379 | lift = 2.3797
+{'protocol_type=tcp', 'service=smtp'} ==> {'label=normal', 'flag=SF'} | support = 0.0544 | confidence = 0.9379 | lift = 1.8638
+{'label=normal', 'service=smtp'} ==> {'flag=SF', 'protocol_type=tcp'} | support = 0.0544 | confidence = 0.9758 | lift = 2.3795
+{'flag=SF', 'service=smtp'} ==> {'label=normal', 'protocol_type=tcp'} | support = 0.0544 | confidence = 0.9961 | lift = 2.3410
+{'label=normal', 'protocol_type=tcp', 'service=smtp'} ==> {'flag=SF'} | support = 0.0544 | confidence = 0.9758 | lift = 1.6402
+{'flag=SF', 'protocol_type=tcp', 'service=smtp'} ==> {'label=normal'} | support = 0.0544 | confidence = 0.9961 | lift = 1.8633
+{'label=normal', 'flag=SF', 'service=smtp'} ==> {'protocol_type=tcp'} | support = 0.0544 | confidence = 1.0000 | lift = 1.2267

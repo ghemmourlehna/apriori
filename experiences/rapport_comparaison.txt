@@ -1,0 +1,36 @@
+============================================================
+  RAPPORT DE COMPARAISON — AMÉLIORATIONS APRIORI
+============================================================
+
+VERSION                     MINSUP   ITEMSETS   RÈGLES    TEMPS (s)
+------------------------------------------------------------
+classique                   0.1000         31       44       0.8929
+dynamic_minsup              0.0100         64       55       5.5621
+dynamic_sqrtn               0.0100        146      208       7.2823
+dynamic_iqr_lift            0.0349        114      153       5.7011
+dic_auto_M                  0.1000         31       44       0.8264
+dic_sqrtn_lift              0.0100        146      163      10.9906
+pbp                         0.1000         31       44       3.3728
+ultimate                    0.0100         41        9      16.1035
+
+============================================================
+  MEILLEURES PERFORMANCES
+============================================================
+  ⚡ Version la plus rapide   : dic_auto_M (0.8264 s)
+  📦 Plus d'itemsets fréquents : dynamic_sqrtn (146)
+  📋 Plus de règles générées  : dynamic_sqrtn (208)
+  🔍 Support le plus bas      : dynamic_minsup (0.0100)
+
+============================================================
+  DESCRIPTION DES VERSIONS
+============================================================
+  classique                 : Apriori standard avec minsup fixe et filtre lift
+  dynamic_minsup            : minsup dynamique basé sur Q1/Q2 pondéré (recalculé par niveau)
+  dynamic_sqrtn             : minsup dynamique = max(0.01, 2/sqrt(N))
+  dynamic_iqr_lift          : minsup = médiane + IQR + std, filtre lift>=1.2
+  dic_auto_M                : DIC avec M blocs calculé automatiquement (cpu, avg_len)
+  dic_sqrtn_lift            : DIC + support sqrtN + filtre lift>=1.5 (combiné)
+  pbp                       : Parallel Block Processing : comptage parallèle par blocs (K = nbCPU x 2)
+  ultimate                  : VERSION FINALE : PBP + DIC + sqrtN + IQR + lift>=1.5 (tout combiné)
+
+

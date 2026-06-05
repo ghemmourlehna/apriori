@@ -1,0 +1,31 @@
+{'flag=S0'} | support = 0.2767
+{'flag=SF'} | support = 0.5949
+{'label=neptune'} | support = 0.3272
+{'label=normal'} | support = 0.5346
+{'protocol_type=tcp'} | support = 0.8152
+{'protocol_type=udp'} | support = 0.1190
+{'service=http'} | support = 0.3202
+{'service=private'} | support = 0.1735
+{'label=neptune', 'flag=S0'} | support = 0.2725
+{'protocol_type=tcp', 'flag=S0'} | support = 0.2767
+{'service=private', 'flag=S0'} | support = 0.1016
+{'flag=SF', 'label=normal'} | support = 0.5032
+{'protocol_type=tcp', 'flag=SF'} | support = 0.4101
+{'flag=SF', 'protocol_type=udp'} | support = 0.1190
+{'flag=SF', 'service=http'} | support = 0.2832
+{'protocol_type=tcp', 'label=neptune'} | support = 0.3272
+{'label=neptune', 'service=private'} | support = 0.1197
+{'protocol_type=tcp', 'label=normal'} | support = 0.4255
+{'label=normal', 'service=http'} | support = 0.3020
+{'protocol_type=tcp', 'service=http'} | support = 0.3202
+{'protocol_type=tcp', 'service=private'} | support = 0.1473
+{'protocol_type=tcp', 'flag=S0', 'label=neptune'} | support = 0.2725
+{'label=neptune', 'service=private', 'flag=S0'} | support = 0.1012
+{'protocol_type=tcp', 'service=private', 'flag=S0'} | support = 0.1016
+{'protocol_type=tcp', 'flag=SF', 'label=normal'} | support = 0.3941
+{'flag=SF', 'label=normal', 'service=http'} | support = 0.2763
+{'protocol_type=tcp', 'flag=SF', 'service=http'} | support = 0.2832
+{'protocol_type=tcp', 'service=private', 'label=neptune'} | support = 0.1197
+{'protocol_type=tcp', 'label=normal', 'service=http'} | support = 0.3020
+{'flag=S0', 'protocol_type=tcp', 'service=private', 'label=neptune'} | support = 0.1012
+{'protocol_type=tcp', 'flag=SF', 'label=normal', 'service=http'} | support = 0.2763

@@ -1,0 +1,9 @@
+version,min_support,nb_itemsets,nb_rules,exec_time_sec
+classique,0.1,31,44,0.8929
+dynamic_minsup,0.01,64,55,5.5621
+dynamic_sqrtn,0.01,146,208,7.2823
+dynamic_iqr_lift,0.0349,114,153,5.7011
+dic_auto_M,0.1,31,44,0.8264
+dic_sqrtn_lift,0.01,146,163,10.9906
+pbp,0.1,31,44,3.3728
+ultimate,0.01,41,9,16.1035
