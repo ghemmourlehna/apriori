@@ -454,11 +454,6 @@ Possible improvements include:
 
 This project was developed as part of a **Data Mining** practical assignment in **Master 1 Visual Computing**.
 
----
-
-
----
-
 ## License
 
 This project is intended for academic and research purposes.
